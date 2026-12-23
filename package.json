@@ -1,0 +1,45 @@
+{
+  "name": "ghost-code",
+  "version": "1.0.0",
+  "description": "Ghost Code — a polished terminal coding agent with a low-chrome, Pi-style TUI, powered by Pi (pi-agent-core, pi-ai, pi-schema) and Ink.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "ghost": "./src/cli.js"
+  },
+  "main": "./src/cli.js",
+  "exports": {
+    ".": "./src/cli.js",
+    "./app": "./src/ui/App.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "coding-agent",
+    "terminal",
+    "tui",
+    "ink",
+    "pi",
+    "ghost-code"
+  ],
+  "dependencies": {
+    "@earendil-works/pi-agent-core": "^1.10.0",
+    "@earendil-works/pi-ai": "^1.10.0",
+    "@earendil-works/pi-schema": "^1.10.0",
+    "cli-highlight": "^2.1.11",
+    "diff": "^9.0.0",
+    "fast-glob": "^3.3.3",
+    "htm": "^3.1.1",
+    "ink": "^8.0.0",
+    "react": "^19.3.0"
+  }
+}
